@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alfin | Software and AI developer</title>
+<meta name="description" content="Alfin (alfindigital): small, fast web tools, market-data dashboards and kits for AI coding agents. Real products, live GitHub numbers.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0d0f" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Alfin | Software and AI developer">
+<meta property="og:description" content="Small, fast web tools and market-data dashboards, built in Indonesia.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://alfin.is-a.dev/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231d1d1f'/%3E%3Cpath d='M9 23 16 9l7 14M12 19h8' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+{{SPRITE}}
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">Alfin</a>
+  <nav class="nav-links" id="nav-links" aria-label="Sections">
+    <span class="t-tabs-pill" aria-hidden="true"></span>
+    <a href="#work">Work</a>
+    <a href="#activity">Activity</a>
+    <a href="#try">Try</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="icon-btn" id="open-palette" type="button" aria-label="Open command menu" aria-haspopup="dialog">{{I_SEARCH}}</button>
+  <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch colour theme">
+    <span class="t-icon-swap" id="theme-swap" data-state="a"><span class="t-icon" data-icon="a">{{I_MOON}}</span><span class="t-icon" data-icon="b">{{I_SUN}}</span></span>
+  </button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="t-stagger" id="hero">
+        <p class="kicker t-stagger-line t-stagger-line--1">Software and AI developer, Indonesia</p>
+        <h1 class="t-stagger-line t-stagger-line--2">Small tools that open fast.</h1>
+        <p class="lede t-stagger-line t-stagger-line--3">I'm Alfin. I build offline-first web tools, market-data dashboards and kits for AI coding agents, and I publish them on GitHub.</p>
+        <div class="cta t-stagger-line t-stagger-line--4">
+          <a class="btn btn--primary" href="#work">See the work</a>
+          <a class="btn btn--quiet t-learn" href="https://github.com/alfindigital" rel="noopener">GitHub {{CHEV}}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="showcase" id="showcase" aria-label="Products, with screenshots of the live sites">
+    <div class="wrap">
+      <div class="stage reveal" id="stage">
+{{SHOTS}}
+      </div>
+      <div class="showcase-ctl">
+        <div class="tabs-scroll">
+          <div class="t-tabs" id="shot-tabs" role="tablist" aria-label="Choose a product">
+            <span class="t-tabs-pill" aria-hidden="true"></span>
+{{TABS}}
+          </div>
+        </div>
+        <div class="shot-caption t-stagger is-shown" id="caption">
+          <h2 class="cap-title t-stagger-line t-stagger-line--1" id="cap-title">{{CAP_TITLE}}</h2>
+          <p class="t-stagger-line t-stagger-line--2" id="cap-desc">{{CAP_DESC}}</p>
+          <div class="shot-links t-stagger-line t-stagger-line--3">
+            <a class="link t-learn" id="cap-live" href="{{CAP_LIVE}}" rel="noopener">Open live {{CHEV}}</a>
+            <a class="link" id="cap-repo" href="{{CAP_REPO}}" rel="noopener">Source</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="index-head reveal">
+        <h2>The work, indexed.</h2>
+        <div class="tabs-scroll">
+          <div class="t-tabs" id="filter-tabs" role="tablist" aria-label="Filter projects">
+            <span class="t-tabs-pill" aria-hidden="true"></span>
+{{FILTERS}}
+          </div>
+        </div>
+      </div>
+      <ul class="rows" id="rows-a">
+{{ROWS_A}}
+      </ul>
+      <div class="t-acc" id="acc" data-open="false">
+        <div class="t-acc-panel" id="acc-panel">
+          <div class="t-acc-panel-inner" id="acc-inner" inert>
+            <ul class="rows" style="border-top:0" id="rows-b">
+{{ROWS_B}}
+            </ul>
+          </div>
+        </div>
+        <div class="more" id="more">
+          <button class="btn btn--quiet t-acc-head" id="acc-head" type="button" aria-expanded="false" aria-controls="acc-panel">
+            <span id="acc-label">Show {{MORE_COUNT}} more</span>
+            <span class="t-acc-chevron"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6.5L8 10.5L12 6.5"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="activity">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Live from GitHub.</h2>
+        <p>These numbers load from GitHub when you open the page.</p>
+      </div>
+      <div class="live reveal" id="live" data-state="loading">
+        <div class="figures">
+          <div class="figure"><b><span class="t-digit-group" id="fig-repos">…</span></b><span>Public repositories</span></div>
+          <div class="figure"><b><span class="t-digit-group" id="fig-contrib">…</span></b><span>Contributions, last year</span></div>
+          <div class="figure"><b><span class="t-digit-group" id="fig-followers">…</span></b><span>Followers</span></div>
+        </div>
+        <div class="t-skel" id="skel" data-state="loading">
+          <div class="t-skel-skeleton is-pulsing" aria-hidden="true"><i></i><i></i></div>
+          <div class="t-skel-content">
+            <div class="heat" id="heat" role="img" aria-label="Contribution graph for the last year"></div>
+            <div class="heat-meta">
+              <span id="heat-note">Each square is one day.</span>
+              <span class="legend" aria-hidden="true">Less<span></span><i></i><i></i><i></i><i></i><i></i><span></span>More</span>
+            </div>
+          </div>
+        </div>
+        <div class="langwrap" id="langs" hidden>
+          <div class="langbar" id="langbar" role="img" aria-label="Language share across public repositories"></div>
+          <ul class="langlist" id="langlist"></ul>
+        </div>
+        <p class="live-error">GitHub did not answer just now. The full history is on <a class="link" href="https://github.com/alfindigital" rel="noopener">github.com/alfindigital</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="try">
+    <div class="wrap">
+      <div class="demo">
+        <div class="sec-head reveal" style="margin:0">
+          <h2>Type it like you'd say it.</h2>
+          <p>A simplified take on beres, my Indonesian to-do app. Write a task in plain words and it picks out the date, time, priority and tag.</p>
+        </div>
+        <div class="demo-card reveal">
+          <form class="demo-form" id="demo-form" autocomplete="off">
+            <label class="sr" for="demo-input">New task</label>
+            <input class="demo-input" id="demo-input" type="text" placeholder="bayar kos besok jam 9 !p1 #keuangan" enterkeyhint="done" spellcheck="false">
+            <button class="btn btn--primary" type="submit">Add</button>
+          </form>
+          <p class="demo-hint">Words it understands: hari ini, besok, lusa, jam 14.30, !p1 to !p3, #tag. Nothing is saved.</p>
+          <ul class="tasks" id="tasks" aria-live="polite"></ul>
+          <p class="tasks-empty" id="tasks-empty" hidden>No tasks yet. Type one above.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="statement reveal"><a href="https://github.com/alfindigital/fokusin" rel="noopener">Fokusin</a> is <strong>154 KB</strong> and <a href="https://github.com/alfindigital/beres" rel="noopener">beres</a> has <strong>zero dependencies</strong>, because most of what I ship should work offline and never ask you to sign up.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2 class="reveal">Say hello.</h2>
+      <a class="mail reveal" href="mailto:gmail@alfindigital.com">gmail@alfindigital.com</a>
+      <div class="cta reveal">
+        <button class="btn btn--primary" id="copy-mail" type="button">
+          <span class="t-icon-swap" id="copy-swap" data-state="a"><span class="t-icon" data-icon="a">{{I_COPY}}</span><span class="t-icon" data-icon="b">{{I_CHECK}}</span></span>
+          Copy email
+        </button>
+        <a class="btn btn--quiet" href="https://github.com/alfindigital" rel="noopener">{{I_GH}} GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Alfin</span>
+    <span>GitHub data loads live from api.github.com. Hosted on GitHub Pages.</span>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim" hidden>
+  <div class="t-modal" id="pal" role="dialog" aria-modal="true" aria-label="Command menu">
+    <div class="pal-field">{{I_SEARCH}}<input id="pal-input" type="text" placeholder="Search" autocomplete="off" spellcheck="false" aria-label="Search commands" aria-controls="pal-list"></div>
+    <ul class="pal-list" id="pal-list" role="listbox"></ul>
+  </div>
+</div>
+<div class="t-toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
