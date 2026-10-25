@@ -19,6 +19,7 @@ Personal developer profile for Alfin, served on GitHub Pages at https://alfin.is
 | `style.css`, `tokens.css`, `app.js` | Styles, design tokens, behaviour. Edit these directly. |
 | `assets/` | Product screenshots used by the showcase. |
 | `tools/build.py`, `tools/index.tpl.html`, `tools/icons.json` | Generator, page template, cached Phosphor icons. |
+| `_config.yml` | Keeps `tools/`, `README.md` and `DESIGN.md` out of the published site. |
 | `CNAME` | Custom domain `alfin.is-a.dev`. **Must stay**: deleting it takes the domain down. |
 | `DESIGN.md` | Design direction and rules the page follows. |
 | `LICENSE` | MIT. |

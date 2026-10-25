@@ -1,0 +1,5 @@
+# GitHub Pages builds this repo with Jekyll. Keep the generator and docs out of the published site.
+exclude:
+  - tools
+  - README.md
+  - DESIGN.md
