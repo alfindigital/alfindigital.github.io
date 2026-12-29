@@ -1,7 +1,6 @@
 (() => {
   "use strict";
   const USER = "alfindigital";
-  const EMAIL = "gmail@alfindigital.com";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -34,16 +33,6 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => toastEl.classList.remove("is-open"), 1800);
   };
-
-  /* ---------- copy email (icon swap + toast) ---------- */
-  const copySwap = $("#copy-swap");
-  const copyEmail = async () => {
-    try { await navigator.clipboard.writeText(EMAIL); toast("Email copied"); }
-    catch (e) { toast(EMAIL); }
-    copySwap.dataset.state = "b";
-    setTimeout(() => { copySwap.dataset.state = "a"; }, 1800);
-  };
-  $("#copy-mail").addEventListener("click", copyEmail);
 
   /* ---------- hero: texts reveal ---------- */
   const hero = $("#hero");
@@ -365,7 +354,8 @@
     { label: "Try the task demo", hint: "#try", run: go("try") },
     { label: "Go to contact", hint: "#contact", run: go("contact") },
     { label: "Open GitHub profile", hint: "github.com", run: () => window.open(`https://github.com/${USER}`, "_blank", "noopener") },
-    { label: "Copy email address", hint: "clipboard", run: copyEmail },
+    { label: "Message me on Telegram", hint: "t.me", run: () => window.open("https://t.me/alfindigital", "_blank", "noopener") },
+    { label: "Book a call", hint: "zcal.co", run: () => window.open("https://zcal.co/alfindigital/consultation", "_blank", "noopener") },
     { label: "Switch colour theme", hint: "light / dark", run: toggleTheme },
   ];
   let shown = [], sel = 0, lastFocus = null, closeTimer;
