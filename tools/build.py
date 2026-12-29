@@ -88,7 +88,6 @@ first = SHOTS[0]
 # ---------- project index ----------
 # name, category, language, icon, description, live url (only if it answered)
 REPOS = [
- ("adimology","markets","TypeScript","chart-line-up","Analyses IDX stock target prices from broker transaction data. Algorithm credit: Adi Sucipto's methodology.",""),
  ("right-issue","markets","TypeScript","calculator","Bilingual rights-issue (HMETD) calculator for IDX stocks.","https://lotmetrik.my.id"),
  ("lotmetrik-des","markets","HTML","chart-line-up","Dashboard of the IDX Sharia-compliant securities list, 2016 to 2026.","https://des.lotmetrik.my.id"),
  ("idx-avg","markets","Python","calculator","Averaging calculator for IDX stocks, built mobile-first as a PWA.",""),
